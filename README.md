@@ -15,3 +15,15 @@ My interests include cloud security, threat detection, digital forensics, networ
 * Developing AI-driven approaches to DDoS attack detection and digital forensic evidence generation.
 * Strengthening my knowledge of AWS cloud security and infrastructure.
 * Building practical cybersecurity projects to improve my technical and investigative skills.
+
+
+🛡️ Technical Interests
+
+* Cloud Security & AWS
+* Digital Forensics & Incident Investigation
+* Threat Detection & Analysis
+* Network & Infrastructure Security
+* 5G Radio Access Network (RAN) Security
+* RAN Performance & Optimization
+* AI & Machine Learning for Cybersecurity
+* Cybersecurity Architecture
